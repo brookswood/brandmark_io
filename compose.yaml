@@ -1,0 +1,10 @@
+services:
+  brandpress:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-8097}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true

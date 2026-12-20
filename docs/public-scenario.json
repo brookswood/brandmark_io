@@ -1,0 +1,102 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  },
+  "start_url": {
+    "url": "https://chat.brandmark.io/generate"
+  },
+  "actions": [
+    {
+      "action": "fill",
+      "step_id": "fill-0",
+      "locator": {
+        "kind": "css",
+        "selector": "[placeholder=\"Brand name\"]"
+      },
+      "value": {
+        "source": "literal",
+        "value": "Onda"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "fill",
+      "step_id": "fill-1",
+      "locator": {
+        "kind": "css",
+        "selector": "[placeholder^=\"Slogan\"]"
+      },
+      "value": {
+        "source": "literal",
+        "value": "A world of sound"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "click",
+      "step_id": "click-2",
+      "locator": {
+        "kind": "css",
+        "selector": ".wizard-next-step-btn"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "fill",
+      "step_id": "fill-3",
+      "locator": {
+        "kind": "css",
+        "selector": ".active [placeholder=\"Keywords\"]"
+      },
+      "value": {
+        "source": "literal",
+        "value": "music, wave"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "click",
+      "step_id": "click-4",
+      "locator": {
+        "kind": "css",
+        "selector": ".wizard-next-step-btn"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "click",
+      "step_id": "click-5",
+      "locator": {
+        "kind": "css",
+        "selector": ".active label:has-text(\"Vibrant\")"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "click",
+      "step_id": "click-6",
+      "locator": {
+        "kind": "css",
+        "selector": ".wizard-next-step-btn"
+      },
+      "timeout_ms": 12000
+    },
+    {
+      "action": "wait_for",
+      "step_id": "ready",
+      "locator": {
+        "kind": "css",
+        "selector": "#wizard"
+      },
+      "state": "hidden",
+      "timeout_ms": 45000
+    }
+  ],
+  "capture": {
+    "at_end": [
+      "accessibility",
+      "dom"
+    ]
+  }
+}
